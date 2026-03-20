@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="32" fill="#2563eb"/>
+  <!-- Document body -->
+  <rect x="44" y="28" width="80" height="104" rx="8" fill="white" opacity="0.95"/>
+  <!-- Document lines -->
+  <rect x="56" y="48" width="44" height="7" rx="3.5" fill="#2563eb" opacity="0.5"/>
+  <rect x="56" y="62" width="56" height="7" rx="3.5" fill="#2563eb" opacity="0.4"/>
+  <rect x="56" y="76" width="36" height="7" rx="3.5" fill="#2563eb" opacity="0.4"/>
+  <rect x="56" y="90" width="48" height="7" rx="3.5" fill="#2563eb" opacity="0.4"/>
+  <rect x="56" y="104" width="40" height="7" rx="3.5" fill="#2563eb" opacity="0.4"/>
+  <!-- Match badge -->
+  <circle cx="138" cy="140" r="42" fill="#15803d"/>
+  <circle cx="138" cy="140" r="36" fill="#16a34a"/>
+  <!-- Checkmark -->
+  <path d="M120 140 L133 153 L158 125" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

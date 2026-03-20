@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.claude/
+app.log
+*.log
+dist/
+build/
+*.egg-info/
+.DS_Store
+Thumbs.db
